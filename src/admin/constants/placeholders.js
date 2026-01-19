@@ -1,0 +1,1 @@
+export const FALLBACK_THUMB = "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='64' height='96'><rect fill='%23262626' width='100%' height='100%'/><text x='50%' y='52%' fill='%23cccccc' font-size='12' text-anchor='middle' font-family='Arial'>No image</text></svg>";
